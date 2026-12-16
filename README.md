@@ -6,23 +6,41 @@
 
 A two-degree-of-freedom planar robotic manipulator project combining mechanical design, structural analysis, power electronics, system dynamics and control engineering.
 
-The project is divided into three engineering phases.
+## Phase 1 – Mechanical Design
 
-## Phase 1 – Mechanical Design and Structural Analysis
-
-- 3D CAD modeling using SolidWorks
-- Two-link planar manipulator design
-- Total reach of 700 mm
+- SolidWorks CAD modeling
+- Two-link planar manipulator
+- Total reach: 700 mm
 - Aluminum 6063-T4 structural components
 - Finite element analysis and displacement evaluation
 
 ## Phase 2 – Power Electronics
 
-- Inverting buck-boost converter design
-- DC motor armature modeling
-- LTspice circuit simulations
-- Current protection circuit design
-- Voltage and current transient response analysis
+### DC Motor and Buck-Boost Converter
+
+Design and simulation of an inverting buck-boost converter integrated with a DC motor armature model.
+
+![Circuit Schematic](01_Motor_Converter_Schematic.png)
+
+### Output Voltage Response
+
+![Output Voltage](02_Output_Voltage.png)
+
+### Inductor Current Analysis
+
+![Inductor Current](03_Inductor_Current.png)
+
+### Current Protection
+
+Current protection circuit design and transient response analysis.
+
+![Protected Motor Current](04_Protected_Motor_Current.png)
+
+### Output Voltage with Current Protection
+
+![Protected Output Voltage](05_Protected_Output_Voltage.png)
+
+All electrical results are based on LTspice simulations.
 
 ## Phase 3 – Modeling and Control Systems
 
@@ -39,16 +57,17 @@ Currently in development using MATLAB/Simulink.
 
 - SolidWorks
 - LTspice
-- MATLAB
-- Simulink
+- MATLAB/Simulink
 - Power Electronics
 - Control Systems
 - Robotics
 
 ## Project Status
 
-- Mechanical design and structural analysis: Completed
-- Power electronics simulations: Completed
-- Modeling and control design: In progress
+| Phase | Status |
+|---|---|
+| Mechanical Design and Structural Analysis | Completed |
+| Power Electronics Simulation | Completed |
+| Modeling and Control Systems | In Progress |
 
 The documented results are based on design and simulation studies, not physical prototype validation.
