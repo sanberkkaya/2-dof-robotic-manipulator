@@ -3,7 +3,7 @@
 **Bahçeşehir University | Mechatronics Engineering Project | 2026–2027**
 
 ## Project Overview
-
+![2-DOF Robotic Manipulator](Robot_Arm_CAD.png)
 A two-degree-of-freedom planar robotic manipulator project combining mechanical design, structural analysis, power electronics, system dynamics and control engineering.
 
 ## Phase 1 – Mechanical Design
